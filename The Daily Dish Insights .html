@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Daily Dish Insights — Latest News & Advertising</title>
+  <meta name="description" content="The Daily Dish Insights: latest news, community updates, and effective advertising services." />
+  <link rel="icon" href="assets/img/logo-gold.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <img src="assets/img/logo-gold.jpeg" alt="The Daily Dish Insights logo" class="logo">
+      <span class="brand-name">The Daily Dish Insights</span>
+    </a>
+    <nav class="site-actions">
+      <a href="tel:0508969314" class="btn primary">Call Us</a>
+      <a href="https://wa.me/233508969314" target="_blank" class="btn">
+        <img src="assets/img/whatsapp.svg" alt="" class="icon">WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Fresh. Fast. Focused.</h1>
+        <p>Get the latest news and reach your audience with powerful, affordable advertising.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#ads">Advertise With Us</a>
+          <a class="btn" href="#news">See Latest Headlines</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/img/logo-silver.jpeg" alt="TDDI emblem" class="hero-logo">
+      </div>
+    </section>
+
+    <section id="news" class="block">
+      <h2>Latest Headlines</h2>
+      <div class="news-list">
+        <article class="news-card">
+          <h3>Breaking: Headline Placeholder</h3>
+          <p>Post your hottest story here. Update this text in <code>index.html</code>.</p>
+          <span class="meta">Updated today</span>
+        </article>
+        <article class="news-card">
+          <h3>Community Spotlight</h3>
+          <p>Highlight a trending topic or a local update.</p>
+          <span class="meta">Trending</span>
+        </article>
+        <article class="news-card">
+          <h3>Editor’s Pick</h3>
+          <p>Pin your most important article to the top.</p>
+          <span class="meta">Editor’s choice</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="ads" class="block alt">
+      <h2>Advertising Services</h2>
+      <p class="lead">Promote your business to a growing audience. Flexible plans that fit any budget.</p>
+      <div class="grid3">
+        <div class="card">
+          <h3>Sponsored Posts</h3>
+          <p>Get featured on our homepage and social channels.</p>
+          <p class="meta">Great for brand awareness</p>
+        </div>
+        <div class="card">
+          <h3>Banner Ads</h3>
+          <p>Eye-catching placements across key pages.</p>
+          <p class="meta">High visibility</p>
+        </div>
+        <div class="card">
+          <h3>Custom Campaigns</h3>
+          <p>We’ll craft a tailored plan to meet your goals.</p>
+          <p class="meta">Made-to-measure</p>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="#contact">Start Advertising</a>
+      </div>
+    </section>
+
+    <section id="community" class="block">
+      <h2>Community Updates</h2>
+      <ul class="bullets">
+        <li>Events and announcements</li>
+        <li>Local business highlights</li>
+        <li>Calls for submissions & tips</li>
+      </ul>
+    </section>
+
+    <section id="blog" class="block alt">
+      <h2>News & Blog</h2>
+      <p class="lead">Add new posts by duplicating a news-card below or linking to separate pages later.</p>
+      <div class="news-list">
+        <article class="news-card">
+          <h3>Welcome to The Daily Dish Insights</h3>
+          <p>This is your newsroom. Edit this section to publish your first story.</p>
+          <span class="meta">How-to</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="block contact">
+      <h2>Contact</h2>
+      <p><strong>Call:</strong> <a href="tel:0508969314">050 896 9314</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/233508969314" target="_blank">
+        <img src="assets/img/whatsapp.svg" class="icon" alt=""> Chat with us</a></p>
+      <form class="contact-form" name="contact">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" placeholder="Your full name">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us about your goals"></textarea>
+        </div>
+        <button class="btn primary" type="submit">Send</button>
+        <p class="form-note">This is a static demo form. Use Netlify Forms, Formspree, or your email for submissions.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> The Daily Dish Insights — All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
